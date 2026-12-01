@@ -5,7 +5,7 @@
 ![Xcode](https://img.shields.io/badge/Xcode-15-blue.svg)
 ![Downloads](https://img.shields.io/github/downloads/perez987/Xattr-remove/total?style=flat&label=Downloads&labelColor=Downloads)
 
-SwiftUI application for macOS that removes `com.apple.quarantine` extended attribute from files downloaded from the Internet. Works by accepting files via drag and drop onto the app window.
+SwiftUI application for macOS that removes `com.apple.quarantine` extended attribute from files downloaded from the Internet. Works by accepting files via drag and drop onto the app window and a Finder service. 
 
 |  |
 |:----|
