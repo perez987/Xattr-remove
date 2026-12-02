@@ -5,7 +5,7 @@
 ![Xcode](https://img.shields.io/badge/Xcode-15-blue.svg)
 ![Downloads](https://img.shields.io/github/downloads/perez987/Xattr-remove/total?style=flat&label=Downloads&labelColor=Downloads)
 
-SwiftUI application for macOS that removes `com.apple.quarantine` extended attribute from files downloaded from the Internet. Works by accepting files via drag and drop onto the app window and a Finder service. 
+SwiftUI application for macOS that removes `com.apple.quarantine` extended attribute from files downloaded from the Internet. Works by accepting files via drag and drop onto the app window and a Finder service or quick action (see `Finder-service` and `Finder-QuickAction` folders). 
 
 |  |
 |:----|
@@ -14,10 +14,6 @@ SwiftUI application for macOS that removes `com.apple.quarantine` extended attri
 ### Quarantine attribute removal
 
 This app is a simpler and lighter version of [Xattr Editor](https://github.com/perez987/Xattr-Editor). Instead of displaying and editing (remove, modify, add) extended attributes, it performs a single task: remove `com.apple.quarantine` in a quick way from files downloaded from the Internet so that they can be opened in macOS without Gatekeeper issues.
-
-#### Finder service
-
-When you launch the app for the first time, a Finder service is installed that makes removing the quarantine attribute even easier: simply open the contextual menu for a downloaded file and select **Remove quarantine**. Ensure that **Remove quarantine** is enabled under *System Settings → Keyboard → Keyboard Shortcuts → Services → Files and Folders*.
 
 ### Digital re-sign (optional)
 

@@ -31,7 +31,8 @@ final class ServiceProvider: NSObject {
             ) as? [URL] ?? []
 
         guard !urls.isEmpty else {
-            error.pointee = "No files received from the Finder service." as NSString
+            error.pointee =
+                "No files received from the Finder service." as NSString
             return
         }
 
